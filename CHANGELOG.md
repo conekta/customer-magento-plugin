@@ -1,3 +1,6 @@
+### 5.6.0 - 2026/12/30
+- Uses conekta-php v9 and Conekta API 2.3.0
+
 ### 5.5.4 - 2026/10/19
 - Webhook now verifies order status and amount with the Conekta API before updating orders
 - Missing order recovery now builds the order from the Conekta API order
