@@ -142,7 +142,7 @@
         </payment>
         <conekta>
             <global>
-                <api_version><![CDATA[2.0.0]]></api_version>
+                <api_version><![CDATA[2.3.0]]></api_version>
                 <plugin_type><![CDATA[Magento 2]]></plugin_type>
                 <plugin_version><![CDATA[5.5.4]]></plugin_version>
             </global>

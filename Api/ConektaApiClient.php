@@ -20,12 +20,12 @@ use Conekta\Model\GetWebhooksResponse;
 use Conekta\Model\OrderRefundRequest;
 use Conekta\Model\OrderRequest;
 use Conekta\Model\OrderResponse;
-use Conekta\Model\OrderUpdateRequest;
+use Conekta\Model\OrderUpdate;
 use Conekta\Model\UpdateCustomer;
 use Conekta\Model\UpdateCustomerPaymentMethodsResponse;
+use Conekta\Model\UpdateWebhook;
 use Conekta\Model\WebhookRequest;
 use Conekta\Model\WebhookResponse;
-use Conekta\Model\WebhookUpdateRequest;
 use Conekta\Payments\Helper\Data as HelperData;
 use GuzzleHttp\Client;
 
@@ -103,7 +103,7 @@ class ConektaApiClient
      */
     public function updateOrder(string $id, array $orderData): OrderResponse
     {
-        $orderUpdateRequest = new OrderUpdateRequest($orderData);
+        $orderUpdateRequest = new OrderUpdate($orderData);
 
         return $this->orderInstance->updateOrder($id, $orderUpdateRequest);
     }
@@ -215,7 +215,7 @@ class ConektaApiClient
      */
     public function updateWebhook(string $webhookID, array $webhookData): WebhookResponse
     {
-        $webhookRequest =  new WebhookUpdateRequest($webhookData);
+        $webhookRequest =  new UpdateWebhook($webhookData);
         return $this->webhooks->updateWebhook($webhookID, $webhookRequest);
     }
 
